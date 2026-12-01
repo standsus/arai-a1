@@ -1,0 +1,8 @@
+@echo off
+chcp 65001 > nul
+cd /d "%~dp0"
+echo 株式会社新井設備 リニューアル提案モック（A案：INDUSTRIAL EDGE）を起動しています...
+echo ブラウザが開かない場合は http://localhost:8080 を開いてください。
+echo 終了するにはこのウィンドウを閉じてください。
+start "" http://localhost:8080
+python -m http.server 8080 --directory dist
